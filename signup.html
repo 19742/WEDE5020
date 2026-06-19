@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logins</title>
+    <link rel="stylesheet" href="css_assets/freshb_beverage.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    
+    <div class="card">
+      <a href="index.html" class="back-home-btn">
+        <i class="fas fa-arrow-left"></i> Back to Home
+      </a>
+
+      <input type="checkbox" id="toggle" class="toggle" />
+      <div class="card-bg"></div>
+      
+      <div class="hero signup">
+        <h2>Welcome Back!</h2>
+        <p>Already a FreshSip member? Sign in to access your dashboard, rewards, and exclusive sip-of-the-month club perks.</p>
+        <label for="toggle">SIGN IN</label>
+      </div>
+      
+      <div class="form signup">
+        <h2>Create Account</h2>
+        <div class="sso">
+          <a class="fa-brands fa-facebook"></a>
+          <a class="fa-brands fa-twitter"></a>
+          <a class="fa-brands fa-linkedin"></a>
+        </div>
+        <p>Or use your email address</p>
+        <form id="signupForm">
+          <input type="text" id="signupName" placeholder="Full name" />
+          <input type="email" id="signupEmail" placeholder="Email address" />
+          <input type="password" id="signupPassword" placeholder="Password" />
+          <button type="submit">SIGN UP</button>
+        </form>
+      </div>
+      
+      <div class="hero signin">
+        <h2>Hey There!</h2>
+        <p>Start your journey to better hydration today. Create your account and get immediate access to our newest beverage blends.</p>
+        <label for="toggle">SIGN UP</label>
+      </div>
+      
+      <div class="form signin">
+        <h2>Sign In</h2>
+        <div class="sso">
+          <a class="fa-brands fa-facebook"></a>
+          <a class="fa-brands fa-twitter"></a>
+          <a class="fa-brands fa-linkedin"></a>
+        </div>
+        <p>Or use your email address</p>
+        <form id="signinForm">
+          <input type="email" id="signinEmail" placeholder="Email address" />
+          <input type="password" id="signinPassword" placeholder="Password" />
+          <a>Forgot password?</a>
+          <button type="submit">SIGN IN</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="js_assets/fresh.js"></script>
+  </body>
+</html>

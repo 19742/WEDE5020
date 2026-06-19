@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online Menu | FreshSip Beverages</title>
+<meta name="description" content="Browse our refreshing selection of classic lemonades, berry fusions, botanical iced teas, and rich fruit smoothies. Order online for campus delivery!">
+    <title>FreshSip Beverages</title>
+        
+    <link rel="stylesheet" href="css_assets/freshb_beverage.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--link to javascript-->
+    
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="FreshSip Logo" class="round-logo">
+            </div>
+            <center><h1 class="company-name">FreshSip <span>Beverages</span></h1></center>
+        </div>
+    
+        <nav class="navbar">
+            <div class="nav-links">
+                <ul>
+                    <li style="display: inline;"><a href="index.html">Home</a></li>
+                    <li style="display: inline;"><a href="about.html">About</a></li>
+                    <li style="display: inline;"><a href="products.html">Products</a></li>
+                    <li style="display: inline;"><a href="enquiries.html">Enquiries</a></li>
+                    <li style="display: inline;"><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="nav-buttons">
+                <a href="#" class="btn-order">Order Online</a>
+                <a href="#" id="cart-nav-link" class="nav-cart">
+    <i class="fa-solid fa-cart-shopping"></i> Cart (<span id="cart-count">0</span>)
+</a>
+                <a href="signup.html" class="btn-signin">Sign In</a>
+            </div>
+        </nav>
+    </header>   
+    <div class="header-spacer"></div>
+
+  <!-- Main Container for all products -->
+<div class="product-gallery">
+
+  <!-- =============================== -->
+  <!-- Product Card 1: Classic Lemonade -->
+  <!-- =============================== -->
+  <div class="beverage-card">
+    <div class="card-image-wrapper">
+      <img src="images/lemone.png" alt="Classic Lemonade" class="card-image">
+      <span class="status-badge bestseller">BESTSELLER</span>
+    </div>
+    
+    <!-- Text Content Area -->
+    <div class="card-details">
+      <h3>Classic Lemonade</h3>
+      <p class="description">A timeless favorite made with freshly squeezed lemons, a touch of sweetness, and a hint of mint.</p>
+      
+      <!-- Flexbox for Price and Rating on one line -->
+      <div class="price-rating-row">
+        <span class="price">R30.00</span>
+        <div class="star-rating">
+          ★★★★★
+          <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= -->
+  <!-- Product Card 2: Iced Tea -->
+  <!-- ========================= -->
+  <div class="beverage-card">
+    <div class="card-image-wrapper">
+      <img src="images/icetea.png" alt="Iced Tea" class="card-image">
+      <span class="status-badge new">NEW</span>
+    </div>
+    <div class="card-details">
+      <h3>Iced Tea</h3>
+      <p class="description">Our signature chilled tea blend, perfect for a sunny afternoon.</p>
+      <div class="price-rating-row">
+        <span class="price">R35.00</span>
+        <div class="star-rating">
+          ★★★★☆
+          <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <!-- ========================= -->
+  <!-- Product Card 3: Berry Smoothie -->
+  <!-- ========================= -->
+  <div class="beverage-card">
+    <div class="card-image-wrapper">
+      <!-- Use the correct path to your berry smoothie image -->
+      <img src="images/smoothie.png.jpg" alt="Berry Smoothie" class="card-image">
+      <span class="status-badge bestseller">BESTSELLER</span>
+    </div>
+    <div class="card-details">
+      <h3>Berry Smoothie</h3>
+      <p class="description">A delicious blend of fresh berries, yogurt, and a hint of honey.</p>
+      <div class="price-rating-row">
+        <span class="price">R40.00</span>
+        <div class="star-rating">
+          ★★★★★
+          <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i> Add</button>
+         
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <!-- ========================= -->
+  <!-- Product Card 4: Tropical Punch -->
+  <!-- ========================= -->
+  <div class="beverage-card">
+    <div class="card-image-wrapper">
+      <!-- Use the correct path to your tropical punch image -->
+      <img src="images/mango.jpg.jpg" alt="Tropical Punch" class="card-image">
+     
+      <span class="status-badge bestseller">BESTSELLER</span>
+    </div>
+    <div class="card-details">
+      <h3>Tropical Punch</h3>
+      <p class="description">A vibrant blend of tropical fruits, perfect for a sunny day.</p>
+      <div class="price-rating-row">
+        <span class="price">R35.00</span>
+        <div class="star-rating">
+          ★★★★☆
+          <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <!-- ========================= -->
+  <!-- Product Card 5: Citrus Fruit -->
+  <!-- ========================= -->
+  <div class="beverage-card">
+    <div class="card-image-wrapper">
+      <!-- Use the correct path to your iced tea image -->
+      <img src="images/citrus.png.jpg" alt="Citrus Fruit" class="card-image">
+      <span class="status-badge new">NEW</span>
+    </div>
+    <div class="card-details">
+      <h3>Citrus Fruit</h3>
+      <p class="description">A zesty blend of orange, grapefruit, and lime.</p>
+      <div class="price-rating-row">
+        <span class="price">R35.00</span>
+        <div class="star-rating">
+          ★★★★☆
+          <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <!-- ========================= -->
+  <!-- Product Card 6: Cola -->
+  <!-- ========================= -->
+  <div class="beverage-card">
+    <div class="card-image-wrapper">
+      <!-- Use the correct path to your iced tea image -->
+      <img src="images/cola.jpg" alt="Cola" class="card-image">
+      <span class="status-badge new">NEW</span>
+    </div>
+    <div class="card-details">
+      <h3>Cola</h3>
+      
+      <p class="description">A classical carbonated drink with a rich caramel flavor and a hint of vanilla.</p>
+      <div class="price-rating-row">
+        <span class="price">R25.00</span>
+        <div class="star-rating">
+          ★★★★★
+          <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <!-- ========================= -->
+  <!-- Product Card 7: Water -->
+  <!-- ========================= -->
+  <div class="beverage-card">
+    <div class="card-image-wrapper">
+      <!-- Use the correct path to your iced tea image -->
+      <img src="images/water.jpg" alt="Water" class="card-image gallery-img">
+     
+    </div>
+    <div class="card-details">
+      <h3>Water</h3>
+      <p class="description">A refreshing and essential beverage, perfect for staying hydrated.</p>
+      <div class="price-rating-row">
+        <span class="price">R10.00</span>
+        <div class="star-rating">
+          ★★★★★
+          <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+</div> 
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <!-- Section 1: About -->
+        <div class="footer-section about">
+            <h3>About FreshSip</h3>
+            <hr class="gold-line">
+            <p>Crafting refreshing beverages dedicated to quality, flavor, and the perfect sip for your day.</p>
+            <div class="social-icons">
+                <!-- Replace # with your social links -->
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+        </div>
+
+        <!-- Section 2: Quick Links -->
+        <div class="footer-section links">
+            <h3>Quick Links</h3>
+            <hr class="gold-line">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Our Products</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Section 3: Contact Info -->
+        <div class="footer-section contact">
+            <h3>Contact Us</h3>
+            <hr class="gold-line">
+            <p>📍 407 Thabo Sehume Building,Pretoria,0002</p>
+            <p>📞 (+27) 74 562 0711</p>
+            <p>✉️ tmokowenya@gmail.com</p>
+            <p>🕒 Mon-Sat: 7am - 8pm</p>
+        </div>
+    </div>
+
+    <!-- Copyright Area -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 FreshSip Beverages. All rights reserved.</p>
+    </div>
+</footer>
+<script src="js_assets/product.js"></script>
+
+<div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-sidebar-header">
+        <h2>Your Basket</h2>
+        <button id="close-cart-btn" class="close-cart-btn">&times;</button>
+    </div>
+    
+    <div id="cart-items-container" class="cart-items-container">
+        <p class="empty-cart-msg">Your cart is empty.</p>
+    </div>
+
+    <div class="cart-sidebar-footer">
+        <div class="cart-total-row">
+            <span>Total:</span>
+            <span id="cart-total-price">R0.00</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+</div>
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+</div>
+<div class="lightbox" id="lightbox">
+    <span class="close-btn">&times;</span>
+
+    <button class="prev-btn">&#10094;</button>
+
+    <img id="lightbox-image" class="lightbox-image">
+
+    <button class="next-btn">&#10095;</button>
+</div>
+</body>
+
+</html>

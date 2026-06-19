@@ -1,0 +1,1828 @@
+:root {
+    --gold: #c59d5f;
+    --dark-bg: #0a0a0a;
+    --text-gray: #a1a1a1;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: white;
+    font-family: 'Playfair Display', serif; 
+    overflow-y: auto; 
+  overflow-x: auto; 
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Header Title */
+.header-title {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 30px 0;
+    text-align: center;
+    border-bottom: 2px solid var(--gold);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navigation */
+nav {
+    background-color: #000;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 8px var(--gold);
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: rgba(10, 10, 10, 0.95);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--gold);
+}
+
+.nav-links a {
+    color: var(--text-gray);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 0.9rem;
+}
+/* Container for the whole menu bar */
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #000;
+    padding: 15px 5%;
+}
+
+
+.nav-buttons a {
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 50px; 
+    font-weight: bold;
+    font-size: 14px;
+    margin-left: 10px;
+    transition: 0.3s;
+    display: inline-block;
+}
+/* Import a premium font for the company name */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+/* --- 1. Fixed Header Logic --- */
+.main-header {
+    position: fixed; /* Fixes it in one location */
+    top: 0;
+    width: 100%;
+    z-index: 1000; /* Ensures it stays on top of everything else */
+    background-color: #000;
+    border-bottom: 2px solid #ffd54f; /* Gold accent line */
+    padding: 10px 0;
+}
+
+/* Prevents page content from starting underneath the fixed header */
+.header-spacer {
+    height: 120px;
+}
+
+/* --- 2. Header Content Layout --- */
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+/* --- 3. Aesthetic Company Name --- */
+.company-name {
+    font-family: 'Playfair Display', serif; 
+    color: #ffd54f; /* Gold color matching your theme */
+    font-size: 32px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* --- 4. Round Logo Styling --- */
+.logo-container {
+    width: 100px;
+    height: 100px;
+    overflow: hidden; 
+    border-radius: 50%; 
+   
+}
+
+.round-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/* --- 5. Navbar Adjustments --- */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd54f;
+}
+
+/* The solid oval button  */
+.btn-order {
+    background-color: #a67c52; /
+    color: #000;
+    border: none;
+}
+
+/* The outlined oval button  */
+.btn-signin {
+    background-color: transparent;
+    color: #a67c52;
+    border: 2px solid #a67c52;
+}
+
+/* Hover effects for the buttons */
+.btn-order:hover {
+    background-color: #c49a6c;
+    transform: scale(1.05);
+}
+
+.btn-signin:hover {
+    background-color: #a67c52;
+    color: #000;
+}
+/* Hero Section Layout */
+.hero {
+    display: flex;
+    height: 80vh;
+    align-items: center;
+    padding: 0 10%;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    z-index: 2;
+}
+
+.tagline {
+    color: var(--gold);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+h1 span {
+    color: var(--gold);
+}
+
+.description {
+    color: var(--text-gray);
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn-solid {
+    background: var(--gold);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.btn-outline {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+/* Image Placement */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    max-width: 120%; /* Large image that might bleed off slightly */
+    filter: drop-shadow(0 0 20px rgba(197, 157, 95, 0.2));
+}
+/* --- Hero Layout Setup --- */
+.hero-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    justify-content: space-between; 
+    background-color: #000; 
+    padding: 50px 10%; 
+    color: #fff;
+}
+
+.hero-text {
+    flex: 1; 
+    padding-right: 50px; /* Space between text and image */
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-family: serif; 
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    font-family: serif; 
+}
+
+.hero-image {
+    flex: 1; 
+    text-align: right;
+}
+
+.hero-image img {
+    max-width: 100%; 
+    height: auto;
+    display: inline-block; 
+}
+
+
+/* 1. Main Gallery Layout (Grid)                      */
+.product-gallery {
+    display: grid;
+    /* This rule creates 3 equal columns automatically */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 60px 10%; 
+    background-color: #000; 
+}
+
+/* Specific rule for the 7th item (Product 7) */
+.beverage-card:last-child {
+    /* Place it starting at the second column, so it is centered in the last row */
+    grid-column: 2;
+}
+
+
+/* 2. Individual Card Styling  */
+.beverage-card {
+    background-color: #7e5a37;
+    background-color: ; 
+    border-radius: 15px; 
+    overflow: hidden; 
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Subtle depth */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transition setup */
+}
+
+/* Hover effect: Card lifts up and shadow increases */
+.beverage-card:hover {
+    transform: translateY(-12px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); 
+}
+
+
+/* 3. Image Styling and Positioning                   */
+.card-image-wrapper {
+    position: relative; 
+    width: 100%;
+    height: 250px; 
+    overflow: hidden;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.3s ease; 
+}
+
+/* hover zoom for the image */
+.beverage-card:hover .card-image {
+    transform: scale(1.05); /* Slight zoom on image */
+}
+
+
+/* 4. Text Details and Colors                        */
+.card-details {
+    padding: 25px; /
+    background-color: #3e2723; 
+}
+
+.card-details h3 {
+    font-family: serif; 
+    font-size: 24px;
+    color: #fff;
+    margin: 0 0 10px 0;
+}
+
+.card-details .description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e0e0e0;
+    margin-bottom: 25px;
+    font-family: sans-serif;
+}
+
+/* Price and Rating Row (Flexbox) */
+.price-rating-row {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    border-top: 1px solid #5d4037; 
+    padding-top: 15px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffd54f; 
+    font-family: sans-serif;
+}
+
+.star-rating {
+    color: #ffd54f; /* Yellow/gold star color */
+    font-size: 18px;
+}
+
+
+/* 5. Status Badges (Bestseller/New)                  */
+.status-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding: 8px 15px;
+    font-weight: bold;
+    font-size: 12px;
+    color: #fff;
+    border-top-left-radius: 10px; /* Specific rounding matching image_8.png */
+    font-family: sans-serif;
+}
+
+.add-to-cart-btn {
+    background-color: var(--brand-gold);
+    color: var(--dark-bg);
+    border: none;
+    padding: 8px 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.add-to-cart-btn:hover {
+    background-color: #e5bd71;
+}
+/* Responsive adjustment for small mobile interfaces */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .nav-links ul {
+        gap: 15px;
+    }
+}
+.status-badge.bestseller {
+    background-color: #2e7d32;
+}
+
+.status-badge.new {
+    background-color: #fbc02d;
+    color: #000;
+}
+
+.site-footer {
+    background-color: #3e2723; /* Dark chocolate brown from image_9.png */
+    color: #f5f1e4; /* Off-white text */
+    padding: 50px 10% 20px;
+    border-top: 3px solid #ffd54f; /* Gold accent line at the very top */
+    font-family: serif;
+    width: 100vw; /* Ensures footer takes full width of the viewport */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-section {
+    flex: 1;
+}
+
+.footer-section h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+/* The small gold underline under headers */
+.gold-line {
+    width: 40px;
+    border: 1px solid #ffd54f;
+    margin: 0 0 20px 0;
+}
+
+.footer-section p, .footer-section li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #d7ccc8;
+}
+
+/* Quick Links List Styling */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li a {
+    color: #d7ccc8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #ffd54f;
+    padding-left: 5px;
+}
+
+.site-footer {
+    clear: both; 
+    background-color: #3e2723;
+    
+}
+
+/* Social Media Icons */
+.social-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 35px;
+    margin-right: 10px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #ffd54f;
+    color: #3e2723;
+}
+
+/* Bottom Copyright Bar */
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    font-size: 13px;
+    color: #a1887f;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+/* css for aboutus page */
+:root {
+  --accent: #c5a059;       
+  --accent-dark: #a68341;
+  --gradient: linear-gradient(135deg, #1a1a1a 0%, #c5a059 100%);
+  --shadow-tint: rgba(197, 160, 89, 0.25);
+  --bg: #000000;          
+  --surface: #ffffff;      
+  --text: #1a1a1a;
+  --input-bg: #f5f5f5;
+  --input-border: #e0e0e0;
+  --easing: cubic-bezier(0.16, 1, 0.3, 1);
+  --easing-panel: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration: 0.6s;
+}
+  
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  font-family: "Euclid Circular A", "Poppins", sans-serif;
+}
+
+.card {
+  position: relative;
+  overflow: auto;
+  width: 660px;
+  height: 440px;
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow:
+    0 20px 80px var(--shadow-tint),
+    0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.toggle {
+  display: none;
+}
+
+.card-bg {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  background: var(--gradient);
+  translate: 0 0;
+  transition: translate var(--duration) var(--easing-panel);
+  will-change: transform;
+}
+
+.toggle:checked ~ .card-bg {
+  translate: 100% 0;
+}
+
+.hero,
+.form {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--duration) var(--easing-panel),
+    visibility var(--duration) var(--easing-panel),
+    translate var(--duration) var(--easing-panel);
+}
+
+/* --- default (unchecked) = signup active --- */
+
+.hero.signup {
+  opacity: 1;
+  visibility: visible;
+  translate: 0;
+}
+
+.hero.signin {
+  left: 50%;
+  translate: 25% 0;
+}
+
+.form.signup {
+  left: 50%;
+  opacity: 1;
+  visibility: visible;
+  translate: 0;
+}
+
+.form.signin {
+  translate: 50% 0;
+}
+
+/* --- checked = signin active --- */
+
+.toggle:checked ~ .hero.signup {
+  opacity: 0;
+  visibility: hidden;
+  translate: -25% 0;
+}
+
+.toggle:checked ~ .hero.signin {
+  opacity: 1;
+  visibility: visible;
+  translate: 0;
+}
+
+.toggle:checked ~ .form.signup {
+  opacity: 0;
+  visibility: hidden;
+  translate: -50% 0;
+}
+
+.toggle:checked ~ .form.signin {
+  opacity: 1;
+  visibility: visible;
+  translate: 0;
+}
+
+/* --- hero styles --- */
+
+.hero {
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 50%;
+  color: #f9f9f9;
+  text-align: center;
+  padding: 0 28px;
+}
+
+h2 {
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.hero p {
+  margin: 0 0 6px;
+  opacity: 0.78;
+  line-height: 1.55;
+  font-size: 14px;
+}
+
+.hero label {
+  padding: 11px 40px;
+  border-radius: 32px;
+  letter-spacing: 0.08em;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  color: inherit;
+  border: 1.5px solid rgba(249, 249, 249, 0.65);
+  background: transparent;
+  transition:
+    color 0.25s var(--easing),
+    background 0.25s var(--easing),
+    border-color 0.25s var(--easing),
+    transform 0.15s var(--easing);
+  cursor: pointer;
+}
+
+.hero label:hover {
+  color: var(--accent-dark);
+  background: #f9f9f9;
+  border-color: #f9f9f9;
+}
+
+.hero label:active {
+  transform: scale(0.97);
+}
+
+/* --- form styles --- */
+
+.form {
+  background: var(--surface);
+  z-index: 1;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 32px;
+}
+
+.form h2 {
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.sso {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.form form > a {
+  font-size: 13px;
+  margin-top: 8px;
+  opacity: 0.45;
+  transition: opacity 0.2s var(--easing);
+  cursor: pointer;
+}
+
+.form form > a:hover {
+  opacity: 0.75;
+}
+
+.sso a {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--input-border);
+  background: var(--input-bg);
+  font-size: 16px;
+  color: #9ca0b8;
+  transition:
+    border-color 0.2s var(--easing),
+    background 0.2s var(--easing),
+    color 0.2s var(--easing),
+    transform 0.18s var(--easing),
+    box-shadow 0.2s var(--easing);
+}
+
+.sso a:nth-child(1):hover {
+  border-color: #1877f2;
+  color: #1877f2;
+  background: rgba(24, 119, 242, 0.07);
+  box-shadow: 0 4px 14px rgba(24, 119, 242, 0.18);
+}
+
+.sso a:nth-child(2):hover {
+  border-color: #1da1f2;
+  color: #1da1f2;
+  background: rgba(29, 161, 242, 0.07);
+  box-shadow: 0 4px 14px rgba(29, 161, 242, 0.18);
+}
+
+.sso a:nth-child(3):hover {
+  border-color: #0a66c2;
+  color: #0a66c2;
+  background: rgba(10, 102, 194, 0.07);
+  box-shadow: 0 4px 14px rgba(10, 102, 194, 0.18);
+}
+
+.sso a:hover {
+  transform: translateY(-2px);
+}
+
+.sso a:active {
+  transform: translateY(0) scale(0.95);
+}
+
+.form form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.form p {
+  margin: 0 0 -6px;
+  text-align: center;
+  opacity: 0.45;
+  font-size: 12px;
+  letter-spacing: 0.01em;
+}
+
+.form input {
+  font-family: inherit;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  background: var(--input-bg);
+  padding: 12px 14px;
+  color: var(--text);
+  width: 100%;
+  outline: none;
+  transition:
+    border-color 0.2s var(--easing),
+    background 0.2s var(--easing),
+    box-shadow 0.2s var(--easing);
+}
+
+.form input::placeholder {
+  color: #9ca0b8;
+}
+
+.form input:focus {
+  border-color: rgba(124, 92, 191, 0.4);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px rgba(124, 92, 191, 0.08);
+}
+
+.form button {
+  border: 0;
+  padding: 13px 0;
+  border-radius: 32px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: #f9f9f9;
+  width: 160px;
+  margin-top: 8px;
+  background: var(--gradient);
+  box-shadow: 0 8px 32px rgba(100, 70, 180, 0.38);
+  cursor: pointer;
+  transition:
+    transform 0.15s var(--easing),
+    box-shadow 0.2s var(--easing);
+}
+
+.form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(100, 70, 180, 0.48);
+}
+
+.form button:active {
+  transform: scale(0.97);
+  box-shadow: 0 4px 16px rgba(100, 70, 180, 0.3);
+}
+
+.back-home-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10; /* Ensures it stays on top of the sliding panels */
+  text-decoration: none;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--input-bg);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: opacity 0.3s ease;
+  opacity: 0.6;
+}
+
+.back-home-btn:hover {
+  opacity: 1;
+  color:var(--accent) ; /* Changes to gold on hover */
+}
+
+/* Adjust the color when the panel slides over it */
+.toggle:checked ~ .back-home-btn {
+  color: #ffffff; /* Keeps it visible if the dark panel slides to the left */
+}
+
+/* About Page Styling */
+/* Ensure the whole page can scroll */
+html, body {
+    height: auto !important;
+    overflow-y: auto !important; /* Forces scroll to be active */
+    background-color: #000; /* Matching Homepage background */
+}
+
+.about-section {
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Takes full screen but allows growth */
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.05); /* Soft glass effect */
+    border: 1px solid rgba(197, 160, 89, 0.3); /* FreshSip Gold Border */
+    border-radius: 24px;
+    padding: 60px 40px;
+    max-width: 850px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+    text-align: left;
+}
+
+.category-tag {
+    color: #c5a059; /* Brand Gold */
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.about-title {
+    color: #ffffff;
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.about-text p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.highlight {
+    color: #c5a059; /* Brand Gold for names/brand */
+    font-weight: bold;
+}
+
+/* This resets the 'body' just for this page */
+.enquiry-page-body {
+    display: block !important; 
+    overflow-y: auto !important;
+    background: #000;
+}
+
+.enquiry-page {
+    padding: 120px 20px 50px; /* Space for Nav bar */
+    max-width: 1000px;
+    margin: 0 auto; /* Centers the whole page content */
+}
+
+.enquiry-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.enquiry-header h1 {
+    color: #c5a059; /* FreshSip Gold */
+    font-size: 2.5rem;
+}
+
+.enquiry-header p {
+    color: #fff;
+    opacity: 0.8;
+}
+
+.form-wrapper {
+    background: #fff; /* Keeping the form white so it's readable */
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 10px 30px rgba(197, 160, 89, 0.2);
+    overflow: hidden;
+}
+
+/* 1. Reset the body so it doesn't 'center' things like a card */
+.enquiry-layout {
+    display: block !important;
+    height: auto !important;
+    overflow-y: auto !important;
+    background: #000;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Fix the Header & Navigation Area */
+.enquiry-layout header, 
+.enquiry-layout nav {
+    width: 100%;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+/* 3. Center the Form Container */
+.enquiry-container {
+    max-width: 900px;
+    margin: 0 auto; /* This is the magic that centers it */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.enquiry-title-area {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.enquiry-title-area h1 {
+    color: #c5a059; /* FreshSip Gold */
+    font-size: 2.5rem;
+}
+
+/* 4. Make the Form look like it belongs to the brand */
+.form-card {
+    width: 100%;
+    background: #fff;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 10px 40px rgba(197, 160, 89, 0.3);
+    overflow: hidden;
+}
+
+/* about 
+/* BODY */
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(
+        180deg,
+        #050505,
+        #111111,
+        #1a1a1a
+    );
+    color: white;
+}
+
+/* HEADER */
+.main-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,215,0,0.2);
+}
+
+/* HEADER CONTENT */
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* LOGO */
+.circle-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border-radius: 50%; /* Makes it perfectly round */
+}
+
+/* COMPANY NAME */
+.company-name {
+    color: #f5c542;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.company-name span {
+    color: white;
+}
+
+/* NAVIGATION */
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5c542;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 140px 20px 80px;
+}
+
+/* CARD */
+.about-card {
+    background: rgba(20,20,20,0.95);
+    border-radius: 24px;
+    padding: 50px;
+    max-width: 900px;
+    border: 1px solid rgba(255,215,0,0.2);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* TAG */
+.category-tag {
+    color: #f5c542;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* TITLE */
+.about-title {
+    font-size: 58px;
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+/* TEXT */
+.about-text p {
+    font-size: 20px;
+    line-height: 1.9;
+    color: #cfcfcf;
+    margin-bottom: 25px;
+}
+
+/* HIGHLIGHT */
+.highlight {
+    color: #f5c542;
+    font-weight: bold;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    padding: 140px 40px 80px;
+    background: linear-gradient(
+        180deg,
+        #050505,
+        #111111
+    );
+    color: white;
+}
+
+/* HEADER TEXT */
+.contact-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.contact-header h1 {
+    font-size: 58px;
+    color: #f5c542;
+    margin-bottom: 15px;
+}
+
+.contact-header p {
+    color: #cfcfcf;
+    font-size: 18px;
+}
+
+/* BRANCH GRID */
+.branches-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+    margin-bottom: 70px;
+}
+
+/* BRANCH CARD */
+.branch-card {
+    background: rgba(20,20,20,0.95);
+    border-radius: 24px;
+    padding: 25px;
+    border: 1px solid rgba(255,215,0,0.2);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transition: 0.3s ease;
+}
+
+.branch-card:hover {
+    transform: translateY(-5px);
+}
+
+.branch-card h2 {
+    color: #f5c542;
+    margin-bottom: 20px;
+}
+
+/* INFO */
+.branch-info p {
+    color: #d4d4d4;
+    margin-bottom: 8px;
+}
+
+/* MAP */
+.branch-card iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 18px;
+    margin-top: 20px;
+}
+
+/* CONTACT DETAILS */
+.contact-details {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 70px;
+}
+
+/* DETAIL BOX */
+.detail-box {
+    background: rgba(20,20,20,0.95);
+    padding: 25px;
+    width: 250px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid rgba(255,215,0,0.2);
+}
+
+.detail-box i {
+    font-size: 28px;
+    color: #f5c542;
+    margin-bottom: 15px;
+}
+
+.detail-box p {
+    color: white;
+}
+
+/* GOOGLE FORM */
+.form-container iframe {
+    width: 100%;
+    height: 900px;
+    border: none;
+    border-radius: 20px;
+}
+
+@media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+}
+
+/* Style for the cart counter badge inside the button */
+#cart-count {
+    background-color: #ffcc00; /* Distinct gold/yellow badge background */
+    color: #111;
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 50%;
+    margin-left: 5px;
+    font-size: 0.85rem;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Enquiry Form Layout Styling */
+.enquiry-page {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.enquiry-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.enquiry-header h1 {
+    font-family: 'Outfit', sans-serif;
+    color: #333;
+}
+
+.form-wrapper {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    border-color: #d4af37; /* Clean Gold highlight border matching your aesthetic */
+    outline: none;
+}
+
+/* Validation Style */
+.error-msg {
+    color: #e74c3c;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.submit-btn {
+    background-color: #d4af37;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #bfa030;
+}
+
+/* About Page Dark Layout Basics */
+.about-layout {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.about-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.about-card {
+    background-color: #1a1a1a;
+    border: 1px solid #d4af3722;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Values Component Tabs Section styling */
+.values-container {
+    margin-top: 40px;
+    border-top: 1px dashed #333;
+    padding-top: 30px;
+}
+
+.values-heading {
+    font-family: 'Outfit', sans-serif;
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.tabs-menu {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    background-color: #262626;
+    border: 1px solid #444;
+    color: #cccccc;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tab-btn i {
+    font-size: 0.9rem;
+}
+
+/* Hover and Active State Colors for Buttons */
+.tab-btn:hover {
+    color: #ffffff;
+    border-color: #d4af37;
+}
+
+.tab-btn.active {
+    background-color: #d4af37;
+    border-color: #d4af37;
+    color: #121212;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+/* Content Panel Visibility & Smooth Transitions */
+.tab-content-wrapper {
+    position: relative;
+    background-color: #222222;
+    border-radius: 12px;
+    padding: 25px;
+    min-height: 120px;
+}
+
+.tab-panel {
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.tab-panel.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.tab-panel h3 {
+    color: #d4af37;
+    font-family: 'Outfit', sans-serif;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.tab-panel p {
+    color: #dddddd;
+    line-height: 1.6;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Cart Controls Layout */
+.cart-controls {
+    display: flex;
+    align-items: center;
+    background-color: #262626;
+    border: 1px solid #444;
+    border-radius: 20px;
+    padding: 2px 8px;
+    gap: 12px;
+}
+
+.cart-btn {
+    background: none;
+    border: none;
+    color: #d4af37; /* FreshSip Accent Gold */
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 5px;
+    transition: color 0.2s ease;
+}
+
+.cart-btn:hover {
+    color: #ffffff;
+}
+
+.item-qty {
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    min-width: 15px;
+    text-align: center;
+}
+
+/* Cart Sidebar Base Panel */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 400px;
+    height: 100%;
+    background-color: #1a1a1a;
+    border-left: 1px solid #d4af3733;
+    z-index: 2000;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%); /* Hides it off-screen by default */
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cart-sidebar.open {
+    transform: translateX(0); /* Slides it into view */
+}
+
+/* Dark Background Blur Layer */
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 1999;
+    display: none;
+}
+
+.cart-overlay.open {
+    display: block;
+}
+
+/* Sidebar Header Elements */
+.cart-sidebar-header {
+    padding: 20px;
+    border-bottom: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-sidebar-header h2 {
+    font-family: 'Outfit', sans-serif;
+    color: #d4af37;
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.close-cart-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* Dynamic Item Container List Row styling */
+.cart-items-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.empty-cart-msg {
+    color: #888;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.cart-item-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #262626;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #444;
+}
+
+.cart-item-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #d4af3733;
+}
+
+.cart-item-info h4 {
+    margin: 0 0 5px 0;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.cart-item-info p {
+    margin: 0;
+    color: #d4af37;
+    font-size: 0.9rem;
+}
+
+/* Sidebar Footer Adjustments */
+.cart-sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid #333;
+    background-color: #141414;
+}
+
+.cart-total-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.checkout-btn {
+    background-color: #d4af37;
+    color: #121212;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.checkout-btn:hover {
+    background-color: #fff;
+}
+
+/* Contact Form Styling */
+.form-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #1a1a1a;
+    border: 1px solid #d4af3733;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+.form-container h2 {
+    color: #d4af37;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-family: 'Outfit', sans-serif;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label {
+    color: #ccc;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    padding: 12px;
+    background-color: #262626;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: #d4af37;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #d4af37;
+    color: #121212;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+}
+
+/* Validation Feedback Styles */
+.error-msg {
+    color: #ff4d4d;
+    font-size: 0.8rem;
+    margin-top: 6px;
+    font-weight: 500;
+    display: block;
+}
+
+/* Leaflet Interactive Map Container Dimensional Layout */
+.branch-card {
+    width: 100%;
+    height: 250px;
+    border-radius: 8px;
+    border: 1px solid #d4af3733;
+    margin-top: 15px;
+    background-color: #222;
+    z-index: 10; /* Ensures control layers display smoothly */
+}
+
+/* Style pop-ups to fit into your black & gold vibe smoothly */
+.leaflet-popup-content-wrapper {
+    background: #1a1a1a !important;
+    color: #ffffff !important;
+    border: 1px solid #d4af37 !important;
+    font-family: 'Poppins', sans-serif;
+}
+.leaflet-popup-tip {
+    background: #d4af37 !important;
+}
+
+/* ==========================================
+   INTERACTIVE INTUITIVE LIGHTBOX CANVAS
+   ========================================== */
+.lightbox-overlay {
+    display: none;
+    position: fixed;
+    z-index: 3000; /* Placed over structural headers and menu sidebars */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px); /* Premium blurry overlay focus */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.lightbox-content {
+    max-width: 85%;
+    max-height: 75vh;
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.9);
+    transform: scale(0.9);
+    transition: transform 0.25s ease-out;
+}
+
+/* Open scale animation hook */
+.lightbox-overlay.active .lightbox-content {
+    transform: scale(1);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 35px;
+    right: 45px;
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.lightbox-close:hover {
+    color: #d4af37;
+    transform: scale(1.1);
+}
+
+#lightboxCaption {
+    margin-top: 18px;
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+/* Pointer cursor variant look modifier */
+.card-image {
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+.card-image:hover {
+    opacity: 0.9;
+}
+
